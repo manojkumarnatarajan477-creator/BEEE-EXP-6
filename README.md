@@ -1,4 +1,4 @@
-<img width="500" height="363" alt="image" src="https://github.com/user-attachments/assets/fde37ea5-1584-4c3c-aa2a-e8837f963431" /># EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name: MANOJ KUMAR N** | | **Reg. No.: 212225230168** | |
 |---|---|---|---|
