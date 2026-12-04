@@ -1,8 +1,9 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name: MANOJ KUMAR N** | | **Reg. No.: 212225230168** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section: 26OD2200** | |
+
+| **Name:** MANOJ KUMAR N | **Reg. No.:** 212225230168 | **Batch / Section:** 26OD2200 |
+| :--- | :--- | :--- |
+
 
 ---
 
